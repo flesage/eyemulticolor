@@ -1,0 +1,12 @@
+name: eyemulticolor
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pyqt=6
+  - numpy
+  - tifffile
+  - pip
+  - pip:
+      - nidaqmx
+

@@ -1,0 +1,30 @@
+{
+  "device_name": "Dev1",
+  "ao_x": "ao0",
+  "ao_y": "ao1",
+  "ai_signal": "ai0",
+  "ao_min_volt": -10.0,
+  "ao_max_volt": 10.0,
+  "wavelength_backend": "mock",
+  "lltf_dll_path": "",
+  "lltf_config_file": "",
+  "lltf_system_name": "",
+  "mode": "Single image",
+  "wl_min_nm": 500,
+  "wl_max_nm": 700,
+  "wl_step_nm": 10,
+  "last_preset": "",
+  "scan": {
+    "n_x": 256,
+    "n_y": 256,
+    "width_deg": 10.0,
+    "height_deg": 10.0,
+    "sample_rate_hz": 50000.0
+  },
+  "calibration": {
+    "x_deg_per_volt": 2.0,
+    "y_deg_per_volt": 2.0,
+    "x_offset_volt": 0.0,
+    "y_offset_volt": 0.0
+  }
+}
